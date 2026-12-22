@@ -14,6 +14,7 @@
 }
 
 .intro-copy:not(.intro-transition-copy),
+.intro-details,
 .crate.media-reveal.is-media-ready {
   animation: intro-item-in 1920ms var(--ease-standard) both;
 }
