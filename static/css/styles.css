@@ -274,10 +274,18 @@ img {
 }
 
 .maintenance-note {
+  position: fixed;
+  z-index: 10;
+  right: 0;
+  bottom: 0;
+  left: 0;
   margin: 0;
+  padding: 1rem var(--page-gutter) calc(1rem + env(safe-area-inset-bottom, 0px));
+  background: var(--color-surface);
   font-family: "Belmonte Ballpoint", "Bradley Hand", "Segoe Print", cursive;
   font-size: 1rem;
   line-height: 1.08;
+  text-align: center;
 }
 
 .intro-links {
